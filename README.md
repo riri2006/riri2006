@@ -1,34 +1,36 @@
 <div align="center">
 
-#  Riddhi Vermaa
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:846044,50:A76D5E,100:98A086&height=190&section=header&text=Riddhi%20Verma&fontColor=DFCCB1&fontSize=54&fontAlignY=38&desc=%E2%9A%A1%20Computer%20Engineering%20Student%20%E2%9A%A1&descAlignY=60&descSize=18" width="100%"/>
 
-### `Computer Engineering Student` 
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=B5C56D&center=true&vCenter=true&width=750&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Practical+AI+Systems+%F0%9F%A4%96;Exploring+Business+Intelligence+%F0%9F%92%BC;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3000&pause=1000&color=C4A071&center=true&vCenter=true&width=750&lines=Turning+Data+into+Insights+%F0%9F%93%9C;Brewing+Practical+AI+Systems+%F0%9F%A7%AA;Casting+Business+Intelligence+Spells+%F0%9F%AA%84;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%E2%9A%A1" />
 
 <br>
 
 <a href="https://github.com/riri2006">
-<img src="https://img.shields.io/badge/GitHub-B5C56D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-C4A071?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=846044"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=riri2006&label=PROFILE%20VIEWS&color=B5C56D&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=riri2006&label=VISITORS%20AT%20HOGWARTS&color=A76D5E&labelColor=98A086&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## Me
+## 🎩 The Sorting Hat Says
 
-I'm **Riddhi**, a Computer Engineering student interested in the space where:
+I'm **Riddhi**, a Computer Engineering student who loves the space where:
 
-**Data × Business × AI × Technology**
+<div align="center">
 
-I enjoy working with data, building practical AI systems, designing dashboards, and turning complex information into something useful and understandable.
+### ✨ **Data × Business × AI × Technology** ✨
 
-### What I'm interested in
+</div>
+
+I enjoy working with data, building practical AI systems, designing dashboards, and turning complicated information into something useful and easy to understand. Think of it as magic, just with more Python.
+
+### 📖 Fields of Study
 
 * 📊 Data Analytics & Business Intelligence
 * 🤖 Artificial Intelligence & Machine Learning
@@ -38,42 +40,42 @@ I enjoy working with data, building practical AI systems, designing dashboards, 
 
 ---
 
-##  Tech Stack
+## 🪄 My Spell Book
 
-###  Data & Analytics
+### 🧪 Potions: Data & Analytics
 
-<img src="https://img.shields.io/badge/SQL-B5C56D?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-F5C9D4?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-B5C56D?style=for-the-badge&logo=powerbi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-F5C9D4?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-B5C56D?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-F5C9D4?style=for-the-badge&logo=matplotlib&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-C4A071?style=for-the-badge&logo=postgresql&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/Excel-C4A071?style=for-the-badge&logo=microsoftexcel&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/Power%20BI-C4A071?style=for-the-badge&logo=powerbi&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/Pandas-C4A071?style=for-the-badge&logo=pandas&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/NumPy-C4A071?style=for-the-badge&logo=numpy&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/Matplotlib-C4A071?style=for-the-badge&logo=matplotlib&logoColor=FFFFFF&labelColor=846044"/>
 
-###  AI / ML
+### ⚡ Charms: AI / ML
 
-<img src="https://img.shields.io/badge/Python-B5C56D?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-F5C9D4?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-B5C56D?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-F5C9D4?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-B5C56D?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Explainable%20AI-F5C9D4?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-C4A071?style=for-the-badge&logo=python&logoColor=FFFFFF&labelColor=98A086"/>
+<img src="https://img.shields.io/badge/NLP-C4A071?style=for-the-badge&labelColor=98A086"/>
+<img src="https://img.shields.io/badge/RAG-C4A071?style=for-the-badge&labelColor=98A086"/>
+<img src="https://img.shields.io/badge/LangChain-C4A071?style=for-the-badge&labelColor=98A086"/>
+<img src="https://img.shields.io/badge/LangGraph-C4A071?style=for-the-badge&labelColor=98A086"/>
+<img src="https://img.shields.io/badge/Explainable%20AI-C4A071?style=for-the-badge&labelColor=98A086"/>
 
-###  Enterprise & Tools
+### 🧹 Wizarding Tools: Enterprise & Tools
 
-<img src="https://img.shields.io/badge/Git-F5C9D4?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-B5C56D?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-F5C9D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-F5C9D4?style=for-the-badge&logo=canva&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-C4A071?style=for-the-badge&logo=git&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/GitHub-C4A071?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/VS%20Code-C4A071?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF&labelColor=846044"/>
+<img src="https://img.shields.io/badge/Canva-C4A071?style=for-the-badge&logo=canva&logoColor=FFFFFF&labelColor=846044"/>
 
 ---
 
-##  Featured Projects
+## 🏰 Magical Creations
 
-###  Anna Sarthi
+### 🍲 Anna Sarthi
 
 **Food Redistribution Platform**
 
-A web platform designed to connect food donors with NGOs and help reduce food wastage.
+A web platform that connects food donors with NGOs to help reduce food wastage. Nothing should vanish without a trace, except the leftovers, in a good way.
 
 **Tech:** React • Supabase • APIs • Leaflet.js • OpenStreetMap
 
@@ -87,11 +89,11 @@ A web platform designed to connect food donors with NGOs and help reduce food wa
 
 ---
 
-###  Explainable AI Interview Assessment
+### 🔮 Explainable AI Interview Assessment
 
 **Multimodal AI Assessment Framework**
 
-An AI-based system exploring how multiple AI techniques can work together for interview assessment.
+An AI-based system that explores how multiple AI techniques can work together to assess interviews, and explain *why* it reached its verdict.
 
 **Areas:** NLP • Computer Vision • RAG • Explainable AI
 
@@ -104,44 +106,42 @@ An AI-based system exploring how multiple AI techniques can work together for in
 
 ---
 
-## 📈 My Learning Path
+## 🎓 My Hogwarts Curriculum
 
 ```text
-              DATA
+        ✦ YEAR 1 ✦  Foundations
                 │
                 ▼
         ┌───────────────┐
-        │      SQL      │
+        │      SQL      │   Charms
         └───────┬───────┘
                 ▼
         ┌───────────────┐
-        │ Excel / Power │
-        │      BI       │
+        │ Excel/Power BI│   Potions
         └───────┬───────┘
                 ▼
         ┌───────────────┐
-        │   Analytics   │
+        │   Analytics   │   Arithmancy
         └───────┬───────┘
                 ▼
         ┌───────────────┐
-        │      AI       │
+        │  Python & AI  │   Defence Against the Dark Arts
         └───────┬───────┘
                 ▼
         ┌───────────────┐
         │  RAG / NLP /  │
-        │   Explainable │
-        │      AI       │
+        │ Explainable AI│   Advanced Spellcraft
         └───────┬───────┘
                 ▼
         ┌───────────────┐
-        │   Enterprise  │
-        │  & Cloud Tech │
+        │  Enterprise & │
+        │  Cloud Tech   │   N.E.W.T. Level
         └───────────────┘
 ```
 
 ---
 
-## 🎯 What I'm Building Towards
+## 🦉 What I'm Building Towards
 
 | Area                     | Focus                          |
 | ------------------------ | ------------------------------ |
@@ -153,7 +153,7 @@ An AI-based system exploring how multiple AI techniques can work together for in
 
 ---
 
-## 🔥 Currently Learning
+## 📜 Currently in Class
 
 ```text
 SQL
@@ -173,23 +173,23 @@ Enterprise & Cloud Technologies
 
 ---
 
-## 📊 GitHub Statistics
+## 🗺️ The Marauder's Map (GitHub Stats)
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=riri2006&show_icons=true&theme=transparent&bg_color=B5C56D&title_color=F5C9D4&text_color=F5C9D4&icon_color=F5C9D4&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=riri2006&show_icons=true&theme=transparent&bg_color=DFCCB1&title_color=A76D5E&text_color=846044&icon_color=A76D5E&border_color=98A086&rank_icon=github&include_all_commits=true&count_private=true" width="49%"/>
 
-<img src="https://streak-stats.demolab.com?user=riri2006&theme=transparent&bg_color=B5C56D&title_color=F5C9D4&text_color=F5C9D4&icon_color=F5C9D4&hide_border=true" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=riri2006&theme=transparent&background=DFCCB1&ring=A76D5E&fire=C4A071&currStreakLabel=846044&sideLabels=846044&currStreakNum=A76D5E&sideNums=A76D5E&dates=846044&border=98A086" width="49%"/>
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riri2006&layout=compact&theme=transparent&bg_color=B5C56D&title_color=F5C9D4&text_color=F5C9D4&icon_color=F5C9D4&hide_border=true" width="42%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riri2006&layout=compact&theme=transparent&bg_color=DFCCB1&title_color=A76D5E&text_color=846044&border_color=98A086" width="42%"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Nagini Slithers Through My Commits
 
 <div align="center">
 
@@ -199,7 +199,7 @@ Enterprise & Cloud Technologies
 
 ---
 
-## 🌱 My Philosophy
+## 🕯️ My Philosophy
 
 <div align="center">
 
@@ -207,48 +207,50 @@ Enterprise & Cloud Technologies
 
 </div>
 
-I believe the best way to learn technology is by building real things, understanding why they work, learning from what breaks, and continuously improving them.
+I believe the best way to learn technology is by building real things, understanding why they work, learning from what breaks, and improving them again and again. Even the best spells take practice.
 
 ---
 
-## 💫 Beyond the Code
+## ⚗️ The Creative Process
 
 ```text
-Learn something new
-        ↓
-      💡 Idea
-        ↓
-   🛠️ Build it
-        ↓
-   📊 Analyze it
-        ↓
- 🔍 Find improvements
-        ↓
-    🚀 Build better
+   Learn something new
+           ↓
+        💡 Idea
+           ↓
+      🛠️ Build it
+           ↓
+      📊 Analyze it
+           ↓
+  🔍 Find improvements
+           ↓
+     🚀 Build better
 ```
 
 ---
 
-## 📫 Let's Connect
+## 🦉 Send Me an Owl
 
 <div align="center">
 
 <a href="https://github.com/riri2006">
-<img src="https://img.shields.io/badge/GitHub-B5C56D?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-C4A071?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=846044"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-F5C9D4?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-C4A071?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=846044"/>
 </a>
 
 <br><br>
 
-**💬 Always learning. Always building.**
+**🪄 Always learning. Always building.**
 
 ### ✨ LEARN • BUILD • ANALYZE • IMPROVE ✨
 
+*Mischief managed.* ⚡
+
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B5C56D,35:B5C56D,70:F5C9D4,100:B5C56D&height=150&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:98A086,50:A76D5E,100:846044&height=150&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
