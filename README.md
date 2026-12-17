@@ -18,7 +18,7 @@
 
 ---
 
-## 🎩 The Sorting Hat Says-
+## 🎩 The Sorting Hat Says
 
 I'm **Riddhi**, a Computer Engineering student who loves the space where:
 
