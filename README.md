@@ -106,7 +106,7 @@ An AI-based system that explores how multiple AI techniques can work together to
 
 ---
 
-## 🎓 My Hogwarts Curriculum
+## 🎓 My Hogwarts Curriculum-
 
 ```text
         ✦ YEAR 1 ✦  Foundations
